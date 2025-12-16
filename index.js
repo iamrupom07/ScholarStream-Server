@@ -53,6 +53,7 @@ async function run() {
       try {
         const result = await scholarshipCollection
           .find()
+          .project({ scholarshipDescription: 0 })
           .sort({ createdAt: -1 })
           .limit(6)
           .toArray();
