@@ -42,6 +42,21 @@ async function run() {
       res.send(result);
     });
 
+    app.get("/featured-scholarships", async (req, res) => {
+      try {
+        const result = await scholarshipCollection
+          .find()
+          .sort({ createdAt: -1 })
+          .limit(6)
+          .toArray();
+        res.status(200).json(result);
+      } catch (error) {
+        res
+          .status(500)
+          .json({ message: "Failed to fetch scholarships", error });
+      }
+    });
+
     // Send a ping to confirm a successful connection
     await client.db("admin").command({ ping: 1 });
     console.log(
