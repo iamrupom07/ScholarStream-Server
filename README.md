@@ -34,6 +34,40 @@ This repository contains the server-side (backend) code for **ScholarStream**, a
 
 ---
 
+## 📡 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/scholarships` | Get all scholarships |
+| GET | `/scholarships/:id` | Get a single scholarship by ID |
+| POST | `/scholarships` | Add a new scholarship (Admin) |
+| PUT | `/scholarships/:id` | Update a scholarship (Admin) |
+| DELETE | `/scholarships/:id` | Delete a scholarship (Admin) |
+| GET | `/applications` | Get all applications |
+| POST | `/applications` | Submit a new application |
+| GET | `/users` | Get all users (Admin) |
+| POST | `/jwt` | Generate JWT token |
+| POST | `/create-payment-intent` | Create Stripe payment intent |
+
+---
+
+## ⚙️ Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+You must have [Node.js](https://nodejs.org/en/) (which includes npm) installed on your local machine.
+
+### Installation
+
+1.  **Clone the repository:**
+    ```sh
+    git clone https://github.com/iamrupom07/ScholarStream-Server.git
+    ```
+
+
+
 
 
 
