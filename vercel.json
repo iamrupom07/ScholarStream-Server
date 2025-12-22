@@ -2,22 +2,15 @@
   "version": 2,
   "builds": [
     {
-      "src": "package.json",
+      "src": "index.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
     {
-      "src": "/api/(.*)",
-      "dest": "/api/$1.js"
-    },
-    {
       "src": "/(.*)",
-      "dest": "/index.html"
+      "dest": "index.js",
+      "methods": ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"]
     }
-  ],
-  "env": {
-    "FIREBASE_API_KEY": "@firebase_api_key",
-    "STRIPE_SECRET_KEY": "@stripe_secret_key"
-  }
+  ]
 }
