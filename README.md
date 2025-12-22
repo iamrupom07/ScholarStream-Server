@@ -67,6 +67,39 @@ You must have [Node.js](https://nodejs.org/en/) (which includes npm) installed o
     ```
 
 
+2.  **Navigate to the project directory:**
+    ```sh
+    cd ScholarStream-Server
+    ```
+
+3.  **Install dependencies:**
+    ```sh
+    npm install
+    ```
+
+4.  **Create an environment file:**
+    Create a `.env` file in the root of the project. Add the following environment variables:
+
+    ```env
+    PORT=5000
+    DB_USER=your_mongodb_username
+    DB_PASS=your_mongodb_password
+    ACCESS_TOKEN_SECRET=your_jwt_secret_key
+    STRIPE_SECRET_KEY=your_stripe_secret_key
+    ```
+
+5.  **Run the application:**
+    ```sh
+    npm start
+    ```
+    
+    Or for development with nodemon:
+    ```sh
+    npm run dev
+    ```
+
+The server will run at `http://localhost:3000`
+
 
 
 
