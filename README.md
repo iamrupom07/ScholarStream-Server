@@ -115,6 +115,13 @@ ScholarStream-Server/
 └── README.md
 ```
 
+---
 
+## 🧑‍💻 Author
+
+* **Rupom (iamrupom07)**
+* GitHub: [@iamrupom07](https://github.com/iamrupom07)
+
+---
 
 
