@@ -101,6 +101,20 @@ You must have [Node.js](https://nodejs.org/en/) (which includes npm) installed o
 The server will run at `http://localhost:3000`
 
 
+---
+
+## 📁 Project Structure
+
+```
+ScholarStream-Server/
+├── index.js
+├── package.json
+├── .env
+├── .gitignore
+├── vercel.json
+└── README.md
+```
+
 
 
 
