@@ -10,14 +10,30 @@ This repository contains the server-side (backend) code for **ScholarStream**, a
 
 ---
 
+
 ## ✨ Features
 
-- **REST API:** Provides endpoints to manage ScholarStream resources.
-- **Authentication & Authorization:** Secures private routes using **JWT** (and/or Firebase token verification if used).
-- **CRUD Operations:** Create, read, update, and delete core resources (e.g., papers/articles, bookmarks, notes, users).
-- **Secure Configuration:** Uses environment variables to protect secrets (DB credentials, JWT secret, etc.).
-- **CORS Enabled:** Allows requests from the client domain.
-- **Error Handling:** Basic error responses and validation (as implemented).
+* **RESTful API:** Well-structured REST API endpoints for all CRUD operations.
+* **User Authentication:** JWT-based authentication for secure access to protected routes.
+* **MongoDB Database:** NoSQL database for storing users, scholarships, applications, and reviews.
+* **Role-Based Access:** Different access levels for users, moderators, and admins.
+* **Payment Processing:** Stripe integration for handling scholarship application fees.
+* **Data Validation:** Server-side validation to ensure data integrity.
+* **Secure Routes:** Protected API endpoints that require valid authentication tokens.
+
+---
+
+## 🛠️ Technology Stack
+
+* **Runtime:** [Node.js](https://nodejs.org/)
+* **Framework:** [Express.js](https://expressjs.com/)
+* **Database:** [MongoDB](https://www.mongodb.com/)
+* **Authentication:** [JSON Web Token (JWT)](https://jwt.io/)
+* **Payment:** [Stripe](https://stripe.com/)
+* **Hosting:** [Vercel](https://vercel.com/)
+
+---
+
 
 
 
